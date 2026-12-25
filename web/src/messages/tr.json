@@ -233,6 +233,22 @@
     "tlpRedIsForNamed": "TLP:RED adı belirtilmiş alıcılar içindir: izleyiciler onu asla görmez ve sorguları sanki yokmuş gibi yanıtlanır."
   },
   "settingsPage": {
+    "account": {
+      "title": "Hesap",
+      "description": "Profiliniz, parolanız, iki adımlı doğrulama ve nerelerde oturum açık olduğu."
+    },
+    "members": {
+      "title": "Üyeler",
+      "description": "Kimler hangi rolle oturum açabilir. İzleyiciler TLP:RED dışında her şeyi görür; düzenleyiciler ayrıca TLP:RED olanları görür, gösterge ekler, içe aktarır ve izin listesini tutar; yöneticiler ayrıca akışları değiştirir, üyeleri ve token'ları yönetir."
+    },
+    "signin": {
+      "title": "Oturum açma",
+      "description": "OpenAsy Identity, Keycloak veya Microsoft Entra ID gibi, oturum açmakta kullanılabilen kimlik sağlayıcıları ve hangi gruplarının hangi rolü verdiği."
+    },
+    "tokens": {
+      "title": "API token'ları",
+      "description": "Betikler ve diğer ürünler için. Her token'ın tek bir rolü ve son kullanma tarihi vardır; gizli değer bir kez gösterilir."
+    },
     "adminsOnly": "Yalnızca yöneticiler",
     "askAnAdminOfThis": "Erişim için bu Threat Intel'in bir yöneticisine başvurun.",
     "signOut": "Çıkış yap"
